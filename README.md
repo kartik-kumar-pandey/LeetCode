@@ -205,6 +205,7 @@
 | [2029-stone-game-ix](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2241-design-an-atm-machine](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2241-design-an-atm-machine) |
+| [2256-minimum-average-difference](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2352-equal-row-and-column-pairs) |
 | [2401-longest-nice-subarray](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2401-longest-nice-subarray) |
@@ -746,6 +747,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2848-points-that-intersect-with-cars](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
