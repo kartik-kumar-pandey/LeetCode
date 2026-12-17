@@ -10,6 +10,7 @@
 | [3345-smallest-divisible-digit-product-i](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -251,6 +252,7 @@
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3834-merge-adjacent-equal-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3903-smallest-stable-index-i) |
