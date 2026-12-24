@@ -274,6 +274,7 @@
 | [0189-rotate-array](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0523-continuous-subarray-sum) |
@@ -908,6 +909,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0319-bulb-switcher) |
 | [1033-moving-stones-until-consecutive](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1033-moving-stones-until-consecutive) |
 ## Knapsack Problem
 |  |
