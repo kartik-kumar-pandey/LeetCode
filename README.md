@@ -281,6 +281,7 @@
 | [0528-random-pick-with-weight](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0528-random-pick-with-weight) |
 | [0592-fraction-addition-and-subtraction](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0592-fraction-addition-and-subtraction) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0877-stone-game) |
 | [1033-moving-stones-until-consecutive](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1033-moving-stones-until-consecutive) |
@@ -626,6 +627,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [2401-longest-nice-subarray](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/2401-longest-nice-subarray) |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
@@ -641,6 +643,7 @@
 | [0098-validate-binary-search-tree](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0110-balanced-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0934-shortest-bridge](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0934-shortest-bridge) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1202-smallest-string-with-swaps](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -790,6 +793,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0322-coin-change](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0934-shortest-bridge](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/0934-shortest-bridge) |
 | [1202-smallest-string-with-swaps](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/1254-number-of-closed-islands) |
