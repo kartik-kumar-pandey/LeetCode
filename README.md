@@ -261,6 +261,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -786,6 +787,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kartik-kumar-pandey/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Breadth-First Search
 |  |
 | ------- |
